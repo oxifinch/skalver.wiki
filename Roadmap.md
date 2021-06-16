@@ -16,8 +16,6 @@ is pretty much the alpha and omega of Skalver's functionality. The actual parser
 engine thing can be found here: (add link to repo)
 (add link to project)
 
----
-
 ## Basic account management features
 
 As it currently stands, users can register with a username and encrypted password,
@@ -30,8 +28,6 @@ and so there is no urgent need to really focus on these features, but they shoul
 properly implemented and tested soon enough as they are essential to the finished 
 product. 
 (add link to project)
-
----
 
 ## Pages: About & feedback
 
